@@ -1,0 +1,12 @@
+C:\Users\Admin´\Desktop\Informática\Wagner-Sql\SQL_GestionEmpleados\pjGestionEmpleados\obj\Debug\pjGestionEmpleados.csproj.AssemblyReference.cache
+C:\Users\Admin´\Desktop\Informática\Wagner-Sql\SQL_GestionEmpleados\pjGestionEmpleados\obj\Debug\pjGestionEmpleados.Presentacion.frmConectar.resources
+C:\Users\Admin´\Desktop\Informática\Wagner-Sql\SQL_GestionEmpleados\pjGestionEmpleados\obj\Debug\pjGestionEmpleados.Properties.Resources.resources
+C:\Users\Admin´\Desktop\Informática\Wagner-Sql\SQL_GestionEmpleados\pjGestionEmpleados\obj\Debug\pjGestionEmpleados.csproj.GenerateResource.cache
+C:\Users\Admin´\Desktop\Informática\Wagner-Sql\SQL_GestionEmpleados\pjGestionEmpleados\obj\Debug\pjGestionEmpleados.csproj.CoreCompileInputs.cache
+C:\Users\Admin´\Desktop\Informática\Wagner-Sql\SQL_GestionEmpleados\pjGestionEmpleados\bin\Debug\pjGestionEmpleados.exe.config
+C:\Users\Admin´\Desktop\Informática\Wagner-Sql\SQL_GestionEmpleados\pjGestionEmpleados\bin\Debug\pjGestionEmpleados.exe
+C:\Users\Admin´\Desktop\Informática\Wagner-Sql\SQL_GestionEmpleados\pjGestionEmpleados\bin\Debug\pjGestionEmpleados.pdb
+C:\Users\Admin´\Desktop\Informática\Wagner-Sql\SQL_GestionEmpleados\pjGestionEmpleados\obj\Debug\pjGestionEmpleados.exe
+C:\Users\Admin´\Desktop\Informática\Wagner-Sql\SQL_GestionEmpleados\pjGestionEmpleados\obj\Debug\pjGestionEmpleados.pdb
+C:\Users\Admin´\Desktop\Informática\Wagner-Sql\SQL_GestionEmpleados\pjGestionEmpleados\obj\Debug\pjGestionEmpleados.exe.config
+C:\Users\Admin´\Desktop\Informática\Wagner-Sql\SQL_GestionEmpleados\pjGestionEmpleados\obj\Debug\pjGestionEmpleados.Presentacion.frmEmpleados.resources
